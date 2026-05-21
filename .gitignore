@@ -1,0 +1,35 @@
+# Arduino build files and artifacts
+build/
+bin/
+*.elf
+*.hex
+*.bin
+*.eep
+*.lst
+*.src
+*.map
+*.sym
+
+# Python cache (for scripts in tools/)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor and IDE config files
+.vscode/
+.idea/
+.clangd/
+compile_commands.json
+*.swp
+*~
